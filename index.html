@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>找回照片｜社会计算 PJ Demo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#182539;font:19px/1.65 system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:24px}h1,h2,p{margin:0 0 12px}h1{font-size:40px}h2{font-size:26px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}section{background:white;border:1px solid #d4dcee;border-radius:14px;padding:22px;margin-bottom:16px}button,select{font:inherit;color:inherit;background:white;border:1px solid #657795;border-radius:8px;padding:9px 14px;min-height:48px;margin:4px 5px 4px 0}button{cursor:pointer}button:hover{background:#e7eeff}button:focus-visible,select:focus-visible{outline:3px solid #255bd1;outline-offset:3px}.primary{background:#214d9b;color:white;border-color:#214d9b}.primary:hover{background:#173675}#screen button{display:block;width:100%;text-align:left}#hint{border-left:4px solid #214d9b;padding-left:12px}small{color:#414e64}@media(max-width:680px){.grid{grid-template-columns:1fr}h1{font-size:32px}}
+</style>
+<main>
+<p><small>社会计算引论 · 期末 PJ 课堂演示</small></p>
+<h1>找回照片</h1>
+<p>任务：在模拟相册里找到「最近删除」，恢复「公园合影」。走错页面时，可以随时查看提示或返回。</p>
+<section>
+<label for="mode">提示方式</label>
+<select id="mode"><option value="fixed">固定教程</option><option value="context">按当前页面提示</option></select>
+<button id="reset">重新开始</button>
+<button id="wrong">从误入「收藏」开始</button>
+</section>
+<div class="grid">
+<section><h2 id="screen-title" tabindex="-1"></h2><div id="screen"></div></section>
+<section><h2>操作提示</h2><button id="help">查看提示</button><p id="hint" role="status">需要时可以查看提示。</p><h2>本轮记录</h2><p id="stats"></p><small>切换提示方式会重置任务。此页使用模拟数据，提示由页面规则生成。</small></section>
+</div>
+</main>
+<script src="demo.js" defer></script>
+</html>
